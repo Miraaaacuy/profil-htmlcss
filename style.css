@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(162, 252, 252);
+}
+img {
+    border: 1px solid white;
+    border-radius: 10px;
+    width: 150px;
+}
+#judul {
+    text-align: center;
+}
+.bio {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.subjudul{
+    font-size: 30px;
+}
+.biodata{
+    background-color: white;
+    border:1px;
+    border-radius: 10px;
+    padding: 1px 10px;
+}
+li{
+     font-size: 18px;
+}
